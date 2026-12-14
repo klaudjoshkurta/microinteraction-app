@@ -1,6 +1,16 @@
 <resources>
     <string name="app_name">Micro Interaction</string>
     <string name="home_title">Micro interactions</string>
+    <plurals name="home_count">
+        <item quantity="one">%d interactive demo</item>
+        <item quantity="other">%d interactive demos</item>
+    </plurals>
+    <string name="duration_hint">Tap to edit hours and minutes</string>
+    <string name="signature_hint">Draw and edit a signature</string>
+    <string name="checklist_hint">Tap to cross off a task</string>
+    <string name="filters_hint">Tap to merge filter chips</string>
+    <string name="scrubber_hint">Swipe to move through days</string>
+    <string name="ratio_hint">Drag to balance coffee and milk</string>
     <string name="home_empty">No interactions yet</string>
     <string name="duration_title">Duration Editor</string>
     <string name="duration_hours">Hr.</string>
