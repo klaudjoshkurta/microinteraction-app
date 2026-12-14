@@ -2,4 +2,9 @@
     <string name="app_name">Micro Interaction</string>
     <string name="home_title">Micro interactions</string>
     <string name="home_empty">No interactions yet</string>
+    <string name="duration_title">Duration Editor</string>
+    <string name="duration_hours">Hr.</string>
+    <string name="duration_minutes">Min.</string>
+    <string name="duration_edit">Edit duration</string>
+    <string name="duration_confirm">Confirm duration</string>
 </resources>

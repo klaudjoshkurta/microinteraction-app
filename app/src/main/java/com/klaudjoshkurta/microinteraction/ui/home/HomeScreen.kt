@@ -54,12 +54,13 @@ internal fun HomeScreen(
             LazyColumn(modifier = content) {
                 itemsIndexed(titles) { index, title ->
                     ListItem(
-                        headlineContent = { Text(stringResource(title)) },
                         trailingContent = {
                             Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight, contentDescription = null)
                         },
                         modifier = Modifier.clickable { onInteractionClick(index) },
-                    )
+                    ) {
+                        Text(stringResource(title))
+                    }
                 }
             }
         }

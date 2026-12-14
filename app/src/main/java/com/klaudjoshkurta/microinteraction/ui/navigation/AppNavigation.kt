@@ -6,6 +6,8 @@ import androidx.navigation3.runtime.NavKey
 import androidx.navigation3.runtime.entryProvider
 import androidx.navigation3.runtime.rememberNavBackStack
 import androidx.navigation3.ui.NavDisplay
+import com.klaudjoshkurta.microinteraction.R
+import com.klaudjoshkurta.microinteraction.ui.durationeditor.DurationEditorScreen
 import com.klaudjoshkurta.microinteraction.ui.home.HomeScreen
 import kotlinx.serialization.Serializable
 
@@ -18,7 +20,12 @@ private data class Interaction(
     val screen: @Composable () -> Unit,
 )
 
-private val interactions = emptyList<Interaction>()
+@Serializable
+private data object DurationEditor : NavKey
+
+private val interactions = listOf(
+    Interaction(DurationEditor, R.string.duration_title) { DurationEditorScreen() },
+)
 
 @Composable
 internal fun AppNavigation() {
