@@ -19,6 +19,7 @@ import com.klaudjoshkurta.microinteraction.ui.datescrubber.DateScrubberScreen
 import com.klaudjoshkurta.microinteraction.ui.durationeditor.DurationEditorScreen
 import com.klaudjoshkurta.microinteraction.ui.home.HomeScreen
 import com.klaudjoshkurta.microinteraction.ui.inkfillfilters.InkFillFiltersScreen
+import com.klaudjoshkurta.microinteraction.ui.ratioslider.RatioSliderScreen
 import com.klaudjoshkurta.microinteraction.ui.scribblechecklist.ScribbleChecklistScreen
 import com.klaudjoshkurta.microinteraction.ui.signaturepad.SignaturePadScreen
 import kotlinx.serialization.Serializable
@@ -49,6 +50,9 @@ private data object InkFillFilters : NavKey
 
 @Serializable
 private data object DateScrubber : NavKey
+
+@Serializable
+private data object RatioSlider : NavKey
 
 private val interactions = listOf(
     Interaction(
@@ -101,6 +105,16 @@ private val interactions = listOf(
             url = "https://gr.pinterest.com/pin/297167275434321388/",
         ),
     ) { DateScrubberScreen() },
+    Interaction(
+        key = RatioSlider,
+        title = R.string.ratio_title,
+        description = R.string.ratio_description,
+        implementationNotes = R.array.ratio_implementation,
+        source = InteractionSourceCredit(
+            label = R.string.ratio_source,
+            url = "https://gr.pinterest.com/pin/1114781714047517638/",
+        ),
+    ) { RatioSliderScreen() },
 )
 
 @Composable
