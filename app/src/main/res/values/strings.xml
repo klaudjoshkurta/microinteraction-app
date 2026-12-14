@@ -61,4 +61,17 @@
         <item><![CDATA[Material 3 Expressive’s <a href=\"https://developer.android.com/reference/kotlin/androidx/compose/material3/MotionScheme#slowSpatialSpec()\">slowSpatialSpec()</a> moves selected chips beside the count.]]></item>
     </string-array>
     <string name="filters_source">Soybean° on X · via PixlPin</string>
+    <string name="scrubber_title">Date Scrubber</string>
+    <string name="scrubber_today">Today</string>
+    <string name="scrubber_open">Choose a date</string>
+    <string name="scrubber_close">Close date picker</string>
+    <string name="scrubber_previous">Previous day</string>
+    <string name="scrubber_next">Next day</string>
+    <string name="scrubber_description">Swipe the ruler or the plus button to browse dates. One tick represents one day. Tap Today to glide back to the current date, or tap the red date to close.</string>
+    <string-array name="scrubber_implementation">
+        <item><![CDATA[<a href=\"https://developer.android.com/reference/kotlin/androidx/compose/foundation/gestures/draggable.modifier\">draggable()</a> turns horizontal movement into days. Release velocity determines how far the ruler coasts before it settles on a whole day.]]></item>
+        <item><![CDATA[A <a href=\"https://developer.android.com/reference/kotlin/androidx/compose/foundation/Canvas.composable\">Canvas</a> draws the visible ticks. They rise near the center and lean into the swipe, while the red marker stays in place.]]></item>
+        <item><![CDATA[Material 3 Expressive’s <a href=\"https://developer.android.com/reference/kotlin/androidx/compose/material3/MotionScheme#defaultSpatialSpec()\">defaultSpatialSpec()</a> reshapes the plus button into a date pill. <a href=\"https://developer.android.com/reference/kotlin/androidx/compose/animation/core/animateFloatAsState.composable\">animateFloatAsState()</a> fades in the shortcut on the side that leads back to today.]]></item>
+    </string-array>
+    <string name="scrubber_source">Saved on Pinterest by Nagasai Vardhan Sarvepalli</string>
 </resources>

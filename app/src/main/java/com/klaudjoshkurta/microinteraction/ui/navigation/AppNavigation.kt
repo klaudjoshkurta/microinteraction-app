@@ -15,6 +15,7 @@ import androidx.navigation3.ui.NavDisplay
 import com.klaudjoshkurta.microinteraction.R
 import com.klaudjoshkurta.microinteraction.ui.components.AppTopBar
 import com.klaudjoshkurta.microinteraction.ui.components.InteractionSourceCredit
+import com.klaudjoshkurta.microinteraction.ui.datescrubber.DateScrubberScreen
 import com.klaudjoshkurta.microinteraction.ui.durationeditor.DurationEditorScreen
 import com.klaudjoshkurta.microinteraction.ui.home.HomeScreen
 import com.klaudjoshkurta.microinteraction.ui.inkfillfilters.InkFillFiltersScreen
@@ -45,6 +46,9 @@ private data object ScribbleChecklist : NavKey
 
 @Serializable
 private data object InkFillFilters : NavKey
+
+@Serializable
+private data object DateScrubber : NavKey
 
 private val interactions = listOf(
     Interaction(
@@ -87,6 +91,16 @@ private val interactions = listOf(
             url = "https://x.com/soybonjour/status/2118757029833499003",
         ),
     ) { InkFillFiltersScreen() },
+    Interaction(
+        key = DateScrubber,
+        title = R.string.scrubber_title,
+        description = R.string.scrubber_description,
+        implementationNotes = R.array.scrubber_implementation,
+        source = InteractionSourceCredit(
+            label = R.string.scrubber_source,
+            url = "https://gr.pinterest.com/pin/297167275434321388/",
+        ),
+    ) { DateScrubberScreen() },
 )
 
 @Composable
