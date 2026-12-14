@@ -7,4 +7,17 @@
     <string name="duration_minutes">Min.</string>
     <string name="duration_edit">Edit duration</string>
     <string name="duration_confirm">Confirm duration</string>
+    <string name="navigate_back">Back</string>
+    <string name="interaction_info">About %1$s</string>
+    <string name="interaction_source">Source</string>
+    <string name="link_unavailable">Couldn’t open this link.</string>
+    <string name="duration_description">Tap the pencil to split the duration into hours and minutes. Tap either value to replace it, then tap the checkmark to bring the fields back together.</string>
+    <string name="interaction_implementation">How it works</string>
+    <string-array name="duration_implementation">
+        <item><![CDATA[Two calls to <a href=\"https://developer.android.com/reference/kotlin/androidx/compose/animation/core/animateFloatAsState.composable\">animateFloatAsState()</a> respond to the same edit toggle. Each uses a different Material 3 Expressive motion spec.]]></item>
+        <item><![CDATA[<a href=\"https://developer.android.com/reference/kotlin/androidx/compose/material3/MotionScheme#fastSpatialSpec()\">fastSpatialSpec()</a> gives the fields their bounce. <a href=\"https://developer.android.com/reference/kotlin/androidx/compose/ui/util/package-summary#lerp(kotlin.Float,kotlin.Float,kotlin.Float)\">lerp()</a> maps the animated value to each field’s width. The gaps and corner radii follow the same value so the fields move together.]]></item>
+        <item><![CDATA[<a href=\"https://developer.android.com/reference/kotlin/androidx/compose/material3/MotionScheme#fastEffectsSpec()\">fastEffectsSpec()</a> drives the icon swap. At the halfway point, the pencil and checkmark trade places. <a href=\"https://developer.android.com/reference/kotlin/androidx/compose/ui/graphics/graphicsLayer.modifier\">graphicsLayer()</a> controls scale and opacity, while <a href=\"https://developer.android.com/reference/kotlin/androidx/compose/ui/draw/blur.modifier\">blur()</a> softens the transition.]]></item>
+        <item><![CDATA[Each <a href=\"https://developer.android.com/reference/kotlin/androidx/compose/foundation/text/BasicTextField.composable\">BasicTextField</a> uses <a href=\"https://developer.android.com/reference/kotlin/androidx/compose/ui/text/TextRange\">TextRange</a> to select all digits on tap. <a href=\"https://developer.android.com/reference/kotlin/androidx/compose/runtime/saveable/rememberSaveable.composable\">rememberSaveable</a> keeps the duration and edit mode across screen rotations.]]></item>
+    </string-array>
+    <string name="duration_source">Posted by Max Shatagin on Pinterest</string>
 </resources>
