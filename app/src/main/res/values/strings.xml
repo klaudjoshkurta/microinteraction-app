@@ -20,4 +20,20 @@
         <item><![CDATA[Each <a href=\"https://developer.android.com/reference/kotlin/androidx/compose/foundation/text/BasicTextField.composable\">BasicTextField</a> uses <a href=\"https://developer.android.com/reference/kotlin/androidx/compose/ui/text/TextRange\">TextRange</a> to select all digits on tap. <a href=\"https://developer.android.com/reference/kotlin/androidx/compose/runtime/saveable/rememberSaveable.composable\">rememberSaveable</a> keeps the duration and edit mode across screen rotations.]]></item>
     </string-array>
     <string name="duration_source">Posted by Max Shatagin on Pinterest</string>
+    <string name="signature_title">Signature Pad</string>
+    <string name="signature_start">Start Signing</string>
+    <string name="signature_finish">Finish Signing</string>
+    <string name="signature_done">Signing Done</string>
+    <string name="signature_sign">Sign</string>
+    <string name="signature_clear">Clear signature</string>
+    <string name="signature_close">Discard signature</string>
+    <string name="signature_edit">Edit signature</string>
+    <string name="signature_draw">Draw your signature here</string>
+    <string name="signature_description">Tap Start Signing and draw with a finger or stylus. Use the circular arrow to clear the pad or the × to discard it. Finish Signing folds the pad away. Tap the pencil to keep drawing.</string>
+    <string-array name="signature_implementation">
+        <item><![CDATA[<a href=\"https://developer.android.com/reference/kotlin/androidx/compose/animation/core/animateFloatAsState.composable\">animateFloatAsState()</a> moves the button and resizes the dashed frame. Material 3 Expressive’s <a href=\"https://developer.android.com/reference/kotlin/androidx/compose/material3/MotionScheme#slowSpatialSpec()\">slowSpatialSpec()</a> adds a small bounce as the pad opens and closes.]]></item>
+        <item><![CDATA[<a href=\"https://developer.android.com/reference/kotlin/androidx/compose/material3/MotionScheme#slowEffectsSpec()\">slowEffectsSpec()</a> softens the button color change. <a href=\"https://developer.android.com/reference/kotlin/androidx/compose/animation/Crossfade.composable\">Crossfade()</a> blends the labels and icons while the frame moves around the drawing.]]></item>
+        <item><![CDATA[Each touch starts a new stroke. A <a href=\"https://developer.android.com/reference/kotlin/androidx/compose/foundation/Canvas.composable\">Canvas</a> connects the points with smooth curves. The drawing stays in memory while this screen is open.]]></item>
+    </string-array>
+    <string name="signature_source">Posted by Oleg Matskov on Pinterest</string>
 </resources>

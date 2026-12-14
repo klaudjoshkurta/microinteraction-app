@@ -17,6 +17,7 @@ import com.klaudjoshkurta.microinteraction.ui.components.AppTopBar
 import com.klaudjoshkurta.microinteraction.ui.components.InteractionSourceCredit
 import com.klaudjoshkurta.microinteraction.ui.durationeditor.DurationEditorScreen
 import com.klaudjoshkurta.microinteraction.ui.home.HomeScreen
+import com.klaudjoshkurta.microinteraction.ui.signaturepad.SignaturePadScreen
 import kotlinx.serialization.Serializable
 
 @Serializable
@@ -34,6 +35,9 @@ private data class Interaction(
 @Serializable
 private data object DurationEditor : NavKey
 
+@Serializable
+private data object SignaturePad : NavKey
+
 private val interactions = listOf(
     Interaction(
         key = DurationEditor,
@@ -45,6 +49,16 @@ private val interactions = listOf(
             url = "https://gr.pinterest.com/pin/898397825676126262/",
         ),
     ) { DurationEditorScreen() },
+    Interaction(
+        key = SignaturePad,
+        title = R.string.signature_title,
+        description = R.string.signature_description,
+        implementationNotes = R.array.signature_implementation,
+        source = InteractionSourceCredit(
+            label = R.string.signature_source,
+            url = "https://gr.pinterest.com/pin/963559282796104897/",
+        ),
+    ) { SignaturePadScreen() },
 )
 
 @Composable
