@@ -17,6 +17,8 @@ import com.klaudjoshkurta.microinteraction.ui.components.AppTopBar
 import com.klaudjoshkurta.microinteraction.ui.components.InteractionSourceCredit
 import com.klaudjoshkurta.microinteraction.ui.durationeditor.DurationEditorScreen
 import com.klaudjoshkurta.microinteraction.ui.home.HomeScreen
+import com.klaudjoshkurta.microinteraction.ui.inkfillfilters.InkFillFiltersScreen
+import com.klaudjoshkurta.microinteraction.ui.scribblechecklist.ScribbleChecklistScreen
 import com.klaudjoshkurta.microinteraction.ui.signaturepad.SignaturePadScreen
 import kotlinx.serialization.Serializable
 
@@ -37,6 +39,12 @@ private data object DurationEditor : NavKey
 
 @Serializable
 private data object SignaturePad : NavKey
+
+@Serializable
+private data object ScribbleChecklist : NavKey
+
+@Serializable
+private data object InkFillFilters : NavKey
 
 private val interactions = listOf(
     Interaction(
@@ -59,6 +67,26 @@ private val interactions = listOf(
             url = "https://gr.pinterest.com/pin/963559282796104897/",
         ),
     ) { SignaturePadScreen() },
+    Interaction(
+        key = ScribbleChecklist,
+        title = R.string.checklist_title,
+        description = R.string.checklist_description,
+        implementationNotes = R.array.checklist_implementation,
+        source = InteractionSourceCredit(
+            label = R.string.checklist_source,
+            url = "https://gr.pinterest.com/pin/858709853987094226/",
+        ),
+    ) { ScribbleChecklistScreen() },
+    Interaction(
+        key = InkFillFilters,
+        title = R.string.filters_title,
+        description = R.string.filters_description,
+        implementationNotes = R.array.filters_implementation,
+        source = InteractionSourceCredit(
+            label = R.string.filters_source,
+            url = "https://x.com/soybonjour/status/2118757029833499003",
+        ),
+    ) { InkFillFiltersScreen() },
 )
 
 @Composable

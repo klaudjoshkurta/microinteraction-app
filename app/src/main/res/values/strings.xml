@@ -36,4 +36,29 @@
         <item><![CDATA[Each touch starts a new stroke. A <a href=\"https://developer.android.com/reference/kotlin/androidx/compose/foundation/Canvas.composable\">Canvas</a> connects the points with smooth curves. The drawing stays in memory while this screen is open.]]></item>
     </string-array>
     <string name="signature_source">Posted by Oleg Matskov on Pinterest</string>
+    <string name="checklist_title">Scribble Checklist</string>
+    <string-array name="checklist_tasks">
+        <item>Read 5 pages of a book 📚</item>
+        <item>Feed the cats 🐈</item>
+        <item>Water the plants 🌱</item>
+    </string-array>
+    <string name="checklist_description">Tap a task to check it off with a handwritten stroke. Tap again to erase the stroke and reopen the task.</string>
+    <string-array name="checklist_implementation">
+        <item><![CDATA[Each row keeps its own checked state with <a href=\"https://developer.android.com/reference/kotlin/androidx/compose/runtime/saveable/rememberSaveable.composable\">rememberSaveable()</a>. The box fills with <a href=\"https://developer.android.com/reference/kotlin/androidx/compose/material3/MotionScheme#fastEffectsSpec()\">fastEffectsSpec()</a> while the white tick draws in.]]></item>
+        <item><![CDATA[The scribble follows a curved path sized to the text. <a href=\"https://developer.android.com/reference/kotlin/androidx/compose/ui/graphics/PathMeasure\">PathMeasure</a> measures its length, including the loops that double back.]]></item>
+        <item><![CDATA[<a href=\"https://developer.android.com/reference/kotlin/androidx/compose/animation/core/animateFloatAsState.composable\">animateFloatAsState()</a> controls how much of the path is visible. Tapping mid-stroke reverses the drawing from its current position.]]></item>
+    </string-array>
+    <string name="checklist_source">Posted by woinles on Pinterest</string>
+    <string name="filters_title">Ink Fill Filters</string>
+    <string name="filters_cycling">Cycling</string>
+    <string name="filters_tennis">Tennis</string>
+    <string name="filters_results">results</string>
+    <string name="filters_count">%1$d results</string>
+    <string name="filters_description">Tap Cycling or Tennis to pull a filter into the results pill. Tap it again to release it. Try selecting both, then removing the first one.</string>
+    <string-array name="filters_implementation">
+        <item><![CDATA[A <a href=\"https://developer.android.com/reference/kotlin/androidx/compose/foundation/Canvas.composable\">Canvas</a> draws a single ink shape. Curved edges pinch where the pills meet, then flatten as the ink fills each chip.]]></item>
+        <item><![CDATA[<a href=\"https://developer.android.com/reference/kotlin/androidx/compose/animation/core/animateFloatAsState.composable\">animateFloatAsState()</a> drives the fill and rolls the count through the sample values. The same ink path clips a white copy of each label, so the letters change color as the ink passes.]]></item>
+        <item><![CDATA[Material 3 Expressive’s <a href=\"https://developer.android.com/reference/kotlin/androidx/compose/material3/MotionScheme#slowSpatialSpec()\">slowSpatialSpec()</a> moves selected chips beside the count.]]></item>
+    </string-array>
+    <string name="filters_source">Soybean° on X · via PixlPin</string>
 </resources>
