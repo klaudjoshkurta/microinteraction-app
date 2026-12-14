@@ -1,3 +1,5 @@
 <resources>
     <string name="app_name">Micro Interaction</string>
+    <string name="home_title">Micro interactions</string>
+    <string name="home_empty">No interactions yet</string>
 </resources>
