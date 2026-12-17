@@ -14,6 +14,9 @@ An Android reference library for small, interactive Jetpack Compose examples. Op
 | [Ink Fill Filters](app/src/main/java/com/klaudjoshkurta/microinteraction/ui/inkfillfilters/InkFillFiltersScreen.kt) | Select both filters, then remove the first. | A moving clip changes the label color as the ink passes. Counts are sample data. |
 | [Date Scrubber](app/src/main/java/com/klaudjoshkurta/microinteraction/ui/datescrubber/DateScrubberScreen.kt) | Swipe the ruler, then tap Today. | Drag velocity and tick spacing determine the landing date. |
 | [Ratio Slider](app/src/main/java/com/klaudjoshkurta/microinteraction/ui/ratioslider/RatioSliderScreen.kt) | Drag the divider toward either edge. | Measured text widths determine when both labels move above the bars. |
+| [Peel to Delete](app/src/main/java/com/klaudjoshkurta/microinteraction/ui/peel/PeelScreen.kt) | Pull a note left past 60% and release. | A moving clip and shaded fold reveal the delete action. |
+| [Liquid Volume](app/src/main/java/com/klaudjoshkurta/microinteraction/ui/liquidvolume/LiquidVolumeScreen.kt) | Drag up or down, then lift your finger. | Drag speed sets the wave height. A damped spring settles the surface. Device audio stays unchanged. |
+| [Zipper Toggle](app/src/main/java/com/klaudjoshkurta/microinteraction/ui/zipper/ZipperScreen.kt) | Zip up to switch on or down to switch off. | Staggered teeth follow the pull, with haptic ticks during the drag. |
 
 ## Run locally
 

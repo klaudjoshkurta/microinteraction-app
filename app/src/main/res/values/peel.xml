@@ -1,0 +1,19 @@
+<resources>
+    <string name="peel_title">Peel to Delete</string>
+    <string name="peel_hint">Pull a folded corner to the left</string>
+    <string name="peel_description">Drag the folded corner of a note to the left. Release after the tick to delete it, or slide back before lifting your finger to keep it. Tap Undo to bring back the last note you deleted.</string>
+    <string-array name="peel_implementation">
+        <item><![CDATA[The drag distance is measured against the width of the note. At 60%, <a href=\"https://developer.android.com/reference/kotlin/androidx/compose/ui/hapticfeedback/HapticFeedback\">HapticFeedback</a> gives you a tick to signal that releasing will delete the note.]]></item>
+        <item><![CDATA[One <a href=\"https://developer.android.com/reference/kotlin/androidx/compose/ui/graphics/Path\">Path</a> clips the note along the crease. A second path draws the underside of the fold. A gradient and a moving shadow make the corner look like it lifts off the page.]]></item>
+        <item><![CDATA[Release before the threshold and a <a href=\"https://developer.android.com/reference/kotlin/androidx/compose/animation/core/SpringSpec\">SpringSpec</a> brings the corner back into place. Past the threshold, the fold slides off the left edge in 230 milliseconds.]]></item>
+    </string-array>
+    <string name="peel_instruction">Pull a folded corner left. Release after the tick to delete.</string>
+    <string name="peel_delete">Delete</string>
+    <string name="peel_undo">Undo</string>
+    <string name="peel_empty">All notes cleared</string>
+    <string-array name="peel_notes">
+        <item>Pick up flowers</item>
+        <item>Develop film</item>
+        <item>Send postcards</item>
+    </string-array>
+</resources>

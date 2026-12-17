@@ -9,6 +9,7 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.rounded.VolumeUp
 import androidx.compose.material.icons.rounded.*
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
@@ -34,6 +35,9 @@ import com.klaudjoshkurta.microinteraction.ui.inkfillfilters.InkFillFiltersScree
 import com.klaudjoshkurta.microinteraction.ui.ratioslider.RatioSliderScreen
 import com.klaudjoshkurta.microinteraction.ui.scribblechecklist.ScribbleChecklistScreen
 import com.klaudjoshkurta.microinteraction.ui.signaturepad.SignaturePadScreen
+import com.klaudjoshkurta.microinteraction.ui.peel.PeelScreen
+import com.klaudjoshkurta.microinteraction.ui.liquidvolume.LiquidVolumeScreen
+import com.klaudjoshkurta.microinteraction.ui.zipper.ZipperScreen
 import kotlinx.serialization.Serializable
 
 @Serializable
@@ -65,6 +69,15 @@ private data object DateScrubber : NavKey
 
 @Serializable
 private data object RatioSlider : NavKey
+
+@Serializable
+private data object Peel : NavKey
+
+@Serializable
+private data object LiquidVolume : NavKey
+
+@Serializable
+private data object Zipper : NavKey
 
 private val interactions = listOf(
     Interaction(
@@ -127,6 +140,24 @@ private val interactions = listOf(
             url = "https://gr.pinterest.com/pin/1114781714047517638/",
         ),
     ) { RatioSliderScreen() },
+    Interaction(
+        key = Peel,
+        homeItem = HomeItem(R.string.peel_title, R.string.peel_hint, Icons.Rounded.Layers),
+        description = R.string.peel_description,
+        implementationNotes = R.array.peel_implementation,
+    ) { PeelScreen() },
+    Interaction(
+        key = LiquidVolume,
+        homeItem = HomeItem(R.string.volume_title, R.string.volume_hint, Icons.AutoMirrored.Rounded.VolumeUp),
+        description = R.string.volume_description,
+        implementationNotes = R.array.volume_implementation,
+    ) { LiquidVolumeScreen() },
+    Interaction(
+        key = Zipper,
+        homeItem = HomeItem(R.string.zipper_title, R.string.zipper_hint, Icons.Rounded.Lock),
+        description = R.string.zipper_description,
+        implementationNotes = R.array.zipper_implementation,
+    ) { ZipperScreen() },
 )
 
 private val destinations = interactions.associateBy { it.homeItem }

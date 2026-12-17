@@ -1,0 +1,12 @@
+<resources>
+    <string name="volume_title">Liquid Volume</string>
+    <string name="volume_hint">Tap or drag up and down</string>
+    <string name="volume_label">Simulated volume</string>
+    <string name="volume_value">%1$d%%</string>
+    <string name="volume_description">Tap anywhere in the slider to set the volume. Drag slowly, then flick up or down and watch the waves settle. This demo leaves your device volume unchanged.</string>
+    <string-array name="volume_implementation">
+        <item><![CDATA[The bottom of the slider is silent and the top is full volume. <a href=\"https://developer.android.com/reference/kotlin/androidx/compose/runtime/saveable/rememberSaveable.composable\">rememberSaveable()</a> keeps the level when you rotate the screen.]]></item>
+        <item><![CDATA[The fill follows your finger while <a href=\"https://developer.android.com/reference/kotlin/androidx/compose/animation/core/animateFloatAsState.composable\">animateFloatAsState()</a> tracks the same level with a spring. The faster you drag, the farther the spring trails behind and the taller the wave grows.]]></item>
+        <item><![CDATA[Two <a href=\"https://developer.android.com/reference/kotlin/androidx/compose/ui/graphics/Path\">Path</a> shapes curve in opposite directions. Each time the spring passes the selected level, the waves switch sides and get smaller.]]></item>
+    </string-array>
+</resources>

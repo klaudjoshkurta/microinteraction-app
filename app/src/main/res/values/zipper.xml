@@ -1,0 +1,12 @@
+<resources>
+    <string name="zipper_title">Zipper Toggle</string>
+    <string name="zipper_hint">Zip up to turn on, down to turn off</string>
+    <string name="zipper_on">On</string>
+    <string name="zipper_off">Off</string>
+    <string name="zipper_description">Slide the pull up to turn the switch on or down to turn it off. Let go halfway through a drag to see the pull snap to the nearer end. You can also tap the zipper to switch it.</string>
+    <string-array name="zipper_implementation">
+        <item><![CDATA[A <a href=\"https://developer.android.com/reference/kotlin/androidx/compose/foundation/Canvas.composable\">Canvas</a> draws two staggered rows of teeth. Above the pull, the rows curve apart. Below it, the teeth fit together along the center seam.]]></item>
+        <item><![CDATA[As you drag, <a href=\"https://developer.android.com/reference/kotlin/androidx/compose/ui/hapticfeedback/HapticFeedback\">HapticFeedback</a> gives a light tick when the pull crosses a tooth. The spacing stays the same in both directions.]]></item>
+        <item><![CDATA[When you lift your finger, <a href=\"https://developer.android.com/reference/kotlin/androidx/compose/animation/core/animateFloatAsState.composable\">animateFloatAsState()</a> springs the pull to the nearer end. <a href=\"https://developer.android.com/reference/kotlin/androidx/compose/runtime/saveable/rememberSaveable.composable\">rememberSaveable()</a> keeps the switch setting across screen rotations.]]></item>
+    </string-array>
+</resources>
